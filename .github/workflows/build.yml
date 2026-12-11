@@ -73,11 +73,11 @@ jobs:
           }
           EOF
 
-      - name: Check Android SDK
+            - name: Check Android SDK
         run: |
           echo "$ANDROID_HOME"
           ls "$ANDROID_HOME/platforms"
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          ls "$ANDROID_HOME/build-tools"background: 
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
